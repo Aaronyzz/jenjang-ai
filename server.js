@@ -449,9 +449,13 @@ const keyConfigured = Boolean(PROVIDER === "anthropic" ? API_KEY : GEMINI_KEY);
 
 app.get("/api/health", (_req, res) => res.json({ ok: true, provider: PROVIDER, model: activeModel, keyConfigured }));
 
-app.listen(PORT, () => {
-  console.log(`Asisten Karier berjalan di http://localhost:${PORT} (${PROVIDER}, model ${activeModel})`);
-  if (!keyConfigured) {
-    console.warn(`Peringatan: ${PROVIDER === "anthropic" ? "ANTHROPIC_API_KEY" : "GEMINI_API_KEY"} belum diatur.`);
-  }
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Asisten Karier berjalan di http://localhost:${PORT} (${PROVIDER}, model ${activeModel})`);
+    if (!keyConfigured) {
+      console.warn(`Peringatan: ${PROVIDER === "anthropic" ? "ANTHROPIC_API_KEY" : "GEMINI_API_KEY"} belum diatur.`);
+    }
+  });
+}
+
+export default app;
