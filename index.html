@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jenjang | Asisten Karier AI</title>
+  <meta name="description" content="Unggah CV, dapatkan saran perbaikan, latihan wawancara dari isi CV sendiri, dan peluang diterima kerja yang jujur.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-step="1">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-8"/><path d="M2 20h20"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 1.8L21.5 17.5l-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.5v.01"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></symbol>
+      <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14a4 4 0 0 0 7 0M9 9.5v.01M15 9.5v.01"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r=".6"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i></div>
+
+  <header class="nav">
+    <a class="brand" href="/" aria-label="Jenjang">
+      <img src="favicon.svg" alt="" width="36" height="36">
+      <span class="brand-name">Jenjang</span>
+      <span class="brand-ai">AI</span>
+    </a>
+    <div class="nav-badges">
+      <span class="badge"><svg class="ic"><use href="#i-bolt"/></svg>Gratis</span>
+      <span class="badge"><svg class="ic"><use href="#i-shield"/></svg>Tanpa login</span>
+      <span class="badge hide-sm">Open source</span>
+    </div>
+  </header>
+
+  <ol class="steps" aria-label="Tahapan">
+    <li data-n="1"><span class="dot">1</span><span class="lbl">Unggah CV</span></li>
+    <li data-n="2"><span class="dot">2</span><span class="lbl">Telaah &amp; wawancara</span></li>
+    <li data-n="3"><span class="dot">3</span><span class="lbl">Penilaian</span></li>
+  </ol>
+
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <span class="pill"><svg class="ic"><use href="#i-sparkle"/></svg>Asisten karier berbasis AI</span>
+      <h1>Bikin CV-mu <span class="grad">sulit untuk ditolak</span></h1>
+      <p>Unggah CV, dapatkan saran per bagian, latihan wawancara yang disusun dari isi CV-mu sendiri, lalu lihat peluang diterima yang jujur, apa adanya.</p>
+      <div class="hero-cta">
+        <a class="btn primary big" href="#start">Mulai sekarang<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <span class="muted small">Gratis, tanpa daftar</span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="float f1">
+        <div class="mini-ring" style="--p:68"><span>68%</span></div>
+        <div><b>Peluang diterima</b><small>Contoh tampilan</small></div>
+      </div>
+      <div class="float f2">
+        <span class="tag tinggi">prioritas tinggi</span>
+        <p>Ganti "bertanggung jawab atas laporan" dengan capaian berangka.</p>
+      </div>
+      <div class="float f3">
+        <span class="chip plus"><svg class="ic"><use href="#i-check"/></svg>Ramah</span>
+        <span class="chip plus"><svg class="ic"><use href="#i-check"/></svg>Percaya diri</span>
+        <span class="chip minus"><svg class="ic"><use href="#i-alert"/></svg>Terkesan memerintah</span>
+      </div>
+      <div class="float f4">
+        <span class="no">1</span>
+        <p>Apa alasan Anda pindah dari perusahaan sebelumnya?</p>
+      </div>
+    </div>
+  </section>
+
+  <main id="start">
+    <div id="error" class="error" role="alert" hidden></div>
+
+    <section id="step-input" class="panel">
+      <div class="panel-head">
+        <span class="panel-icon"><svg class="ic"><use href="#i-upload"/></svg></span>
+        <div>
+          <h2>Mulai dari CV-mu</h2>
+          <p class="muted">Format PDF atau tempel teksnya. Isi posisi dan lowongan agar saran lebih tepat.</p>
+        </div>
+      </div>
+
+      <form id="cv-form">
+        <label class="drop" id="drop">
+          <input type="file" id="cv-file" accept="application/pdf">
+          <span class="drop-icon"><svg class="ic"><use href="#i-doc"/></svg></span>
+          <span id="drop-label">Pilih file CV (PDF) atau seret ke sini</span>
+          <small class="muted">Maksimal 8 MB</small>
+        </label>
+
+        <div class="or"><span>atau tempel teks CV</span></div>
+        <textarea id="cv-text" rows="6" placeholder="Tempel isi CV di sini"></textarea>
+
+        <div class="row">
+          <label>Posisi yang dilamar
+            <input type="text" id="role" maxlength="200" placeholder="Opsional, mis. Data Analyst">
+          </label>
+          <label>Bahasa hasil
+            <select id="lang">
+              <option value="id">Indonesia</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+        </div>
+
+        <label>Deskripsi lowongan
+          <textarea id="jd" rows="4" maxlength="6000" placeholder="Opsional, tempel persyaratan lowongan agar saran lebih tepat"></textarea>
+        </label>
+
+        <button type="submit" class="btn primary big">Analisis CV<svg class="ic"><use href="#i-sparkle"/></svg></button>
+      </form>
+    </section>
+
+    <div id="busy" class="busy" hidden>
+      <span class="spinner"></span>
+      <div class="busy-text">
+        <b id="busy-label"></b>
+        <span class="muted small">Biasanya sekitar setengah sampai satu menit</span>
+      </div>
+      <div class="bar"><i></i></div>
+    </div>
+
+    <section id="step-review" hidden>
+      <div class="section-bar">
+        <h2><span class="num-badge">1</span>Hasil telaah CV</h2>
+        <button type="button" id="restart" class="btn ghost"><svg class="ic"><use href="#i-refresh"/></svg>Mulai ulang</button>
+      </div>
+      <p id="summary" class="lead"></p>
+
+      <h3><svg class="ic good"><use href="#i-check"/></svg>Sudah kuat</h3>
+      <ul id="strengths" class="ticks"></ul>
+
+      <h3><svg class="ic warn"><use href="#i-edit"/></svg>Yang perlu diganti atau diperkuat</h3>
+      <div id="suggestions" class="stack"></div>
+
+      <div class="section-bar gap">
+        <h2><span class="num-badge">2</span>Simulasi wawancara</h2>
+      </div>
+      <p class="muted">Pertanyaan berikut disusun dari isi CV-mu. Jawab seperti di wawancara sungguhan.</p>
+      <div id="questions" class="stack"></div>
+      <button type="button" id="evaluate" class="btn primary big">Nilai jawaban saya<svg class="ic"><use href="#i-target"/></svg></button>
+    </section>
+
+    <section id="step-result" hidden>
+      <div class="section-bar">
+        <h2><span class="num-badge">3</span>Penilaian</h2>
+      </div>
+
+      <div class="score card">
+        <div class="ring" id="ring" style="--p:0"><span class="ring-num"><b id="percent">0</b><small>%</small></span></div>
+        <div class="score-body">
+          <span class="muted small" id="assumed"></span>
+          <p id="verdict" class="lead"></p>
+          <p id="reasoning"></p>
+        </div>
+      </div>
+
+      <h3><svg class="ic"><use href="#i-chart"/></svg>Rincian</h3>
+      <div id="breakdown" class="grid2"></div>
+
+      <div class="cols">
+        <div>
+          <h3><svg class="ic good"><use href="#i-plus"/></svg>Nilai plus</h3>
+          <div id="positives" class="stack tight"></div>
+        </div>
+        <div>
+          <h3><svg class="ic bad"><use href="#i-minus"/></svg>Nilai minus</h3>
+          <div id="negatives" class="stack tight"></div>
+        </div>
+      </div>
+
+      <h3><svg class="ic"><use href="#i-smile"/></svg>Gaya komunikasi</h3>
+      <div id="communication" class="grid2"></div>
+
+      <h3><svg class="ic"><use href="#i-chat"/></svg>Umpan balik per jawaban</h3>
+      <div id="feedback" class="stack"></div>
+
+      <h3><svg class="ic"><use href="#i-bolt"/></svg>Langkah paling berdampak</h3>
+      <ol id="actions" class="actions"></ol>
+
+      <button type="button" id="restart2" class="btn ghost"><svg class="ic"><use href="#i-refresh"/></svg>Coba CV lain</button>
+    </section>
+  </main>
+
+  <section class="features" id="features">
+    <article class="feat">
+      <span class="feat-icon c1"><svg class="ic"><use href="#i-edit"/></svg></span>
+      <h4>Saran per bagian</h4>
+      <p>Kutipan dari CV-mu, masalahnya, dan contoh kalimat pengganti.</p>
+    </article>
+    <article class="feat">
+      <span class="feat-icon c2"><svg class="ic"><use href="#i-chat"/></svg></span>
+      <h4>Wawancara dari CV-mu</h4>
+      <p>Alasan bergabung, alasan keluar, dan klarifikasi klaim yang kabur.</p>
+    </article>
+    <article class="feat">
+      <span class="feat-icon c3"><svg class="ic"><use href="#i-target"/></svg></span>
+      <h4>Peluang yang jujur</h4>
+      <p>Persentase diterima dengan alasan dan bukti, bukan basa-basi.</p>
+    </article>
+    <article class="feat">
+      <span class="feat-icon c4"><svg class="ic"><use href="#i-smile"/></svg></span>
+      <h4>Gaya komunikasi</h4>
+      <p>Sopan, percaya diri, ramah, atau terkesan memerintah? Semua dinilai.</p>
+    </article>
+  </section>
+
+  <footer>
+    <div class="foot-brand"><img src="favicon.svg" alt="" width="24" height="24"><b>Jenjang</b></div>
+    <p>Proyek open source (MIT). CV dikirim ke penyedia AI yang dikonfigurasi (Gemini atau Claude) untuk diproses dan tidak disimpan oleh aplikasi ini. Persentase adalah perkiraan, bukan jaminan hasil seleksi.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

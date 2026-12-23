@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jenjang">
+  <defs>
+    <linearGradient id="g" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b4bf0"/>
+      <stop offset="0.55" stop-color="#a24bf0"/>
+      <stop offset="1" stop-color="#f0509a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#g)"/>
+  <rect x="12" y="38" width="11" height="14" rx="3.2" fill="#fff" fill-opacity=".55"/>
+  <rect x="26.5" y="28" width="11" height="24" rx="3.2" fill="#fff" fill-opacity=".8"/>
+  <rect x="41" y="18" width="11" height="34" rx="3.2" fill="#fff"/>
+  <path d="M46.5 5.5l1.7 4.3 4.3 1.7-4.3 1.7-1.7 4.3-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#ffd166"/>
+</svg>
